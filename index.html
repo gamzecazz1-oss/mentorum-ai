@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mentorum AI</title>
+</head>
+<body>
+
+<h1>Mentorum AI - Yanlış Soru Analizi</h1>
+
+<textarea id="question" placeholder="Soruyu buraya yapıştır..." rows="6" cols="50"></textarea>
+<br><br>
+
+<button onclick="analyze()">Analiz Et</button>
+
+<p id="result"></p>
+
+<script>
+function analyze() {
+  let text = document.getElementById("question").value;
+
+  if(text.length < 10){
+    document.getElementById("result").innerText = "Lütfen daha uzun bir soru gir.";
+  } else {
+    document.getElementById("result").innerText = "Bu soru muhtemelen dikkat hatasından kaçmış.";
+  }
+}
+</script>
+
+</body>
+</html>
